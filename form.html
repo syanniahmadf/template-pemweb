@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coffee Shop Form</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav>
+      <div class="logo">Solura Coffee</div>
+      <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="galeri.html">Galeri</a></li>
+        <li><a href="form.html">Order</a></li>
+        <li><a href="tabel.html">Tabel</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      <button id="darkToggle">🌙</button>
+    </nav>
+
+    <!-- Form Section -->
+    <section class="form-section">
+      <h1>Formulir Order Coffee</h1>
+      <form action="#" method="post" class="form-container">
+        <!-- Nama -->
+        <label for="nama">Nama Pelanggan:</label>
+        <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required />
+
+        <!-- Email -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Masukkan email" required />
+
+        <!-- Nomor HP -->
+        <label for="nohp">Nomor HP:</label>
+        <input type="tel" id="nohp" name="nohp" placeholder="08xxxxxxxxxx" required />
+
+        <!-- Dropdown Menu -->
+        <label for="menu">Pilih Menu:</label>
+        <select id="menu" name="menu" required>
+          <option value="">-- Pilih Menu --</option>
+          <option value="espresso">Espresso</option>
+          <option value="latte">Caffe Latte</option>
+          <option value="cappuccino">Cappuccino</option>
+          <option value="americano">Americano</option>
+          <option value="mocha">Mocha</option>
+        </select>
+
+        <!-- Radio Size -->
+        <label>Ukuran Cup:</label>
+        <div class="radio-group">
+          <input type="radio" id="small" name="size" value="Small" required />
+          <label for="small">Small</label>
+          <input type="radio" id="medium" name="size" value="Medium" />
+          <label for="medium">Medium</label>
+          <input type="radio" id="large" name="size" value="Large" />
+          <label for="large">Large</label>
+        </div>
+
+        <!-- Checkbox Tambahan -->
+        <label>Tambahan:</label>
+        <div class="checkbox-group">
+          <input type="checkbox" id="extra-shot" name="extra" value="Extra Shot" />
+          <label for="extra-shot">Extra Shot</label>
+          <input type="checkbox" id="soy-milk" name="extra" value="Soy Milk" />
+          <label for="soy-milk">Soy Milk</label>
+          <input type="checkbox" id="whipped-cream" name="extra" value="Whipped Cream" />
+          <label for="whipped-cream">Whipped Cream</label>
+        </div>
+
+        <!-- Textarea Catatan -->
+        <label for="pesan">Catatan:</label>
+        <textarea id="pesan" name="pesan" rows="4" placeholder="Tuliskan catatan khusus (misalnya tanpa gula)..."></textarea>
+
+        <!-- Tombol Submit -->
+        <button type="submit">Pesan Sekarang</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-container">
+        <p>&copy; 2025 Solura Coffee. Semua Hak Dilindungi.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
